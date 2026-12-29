@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nirmala Govindhan — Personal Portfolio</title>
+  <meta
+    name="description"
+    content="Personal portfolio of Nirmala Govindhan from Yercaud — Full-Stack Web Developer & UI Designer skilled in HTML5, CSS3, JavaScript, Python, FastAPI, MySQL, PostgreSQL, Supabase, Figma, and Canva."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header & Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-container">
+      <a href="#about" class="brand">
+        <span class="brand-mark">NG</span>
+        <span class="brand-text">Nirmala<span class="accent-dot">.</span></span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#about" class="nav-link active">About Me</a>
+        <a href="#yercaud" class="nav-link">Yercaud</a>
+        <a href="#skills-projects" class="nav-link">Skills &amp; Projects</a>
+        <a href="#booking-project" class="nav-link">Booking.com</a>
+        <a href="#hobbies" class="nav-link">Hobbies</a>
+        <a href="#contact" class="nav-link nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. ABOUT ME (HERO + BIO) -->
+    <section id="about" class="section hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow-pill">
+            <span class="status-dot"></span>
+            <span>01 / About Me &bull; Full-Stack Developer &amp; Designer</span>
+          </div>
+          <h1 class="hero-title">
+            Hi, I’m <span class="highlight-text">Nirmala Govindhan</span>
+          </h1>
+          <p class="hero-lead">
+            I design and build clean, user-centered web applications—combining expressive
+            <strong>Frontend &amp; Design</strong> with dependable <strong>Python, FastAPI &amp; SQL</strong> backends.
+          </p>
+          <p class="hero-bio">
+            Rooted in the peaceful hills of <strong>Yercaud</strong>, I bring curiosity, calm problem-solving,
+            bold communication, and strong teamwork into every project I create—from hands-on physical mechanisms
+            to full-stack web experiences deployed on the cloud.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#booking-project" class="btn btn-primary">
+              Explore Booking.com Project &rarr;
+            </a>
+            <a
+              href="https://docs.google.com/document/d/1hfiKY-p93LYmDGLzL8mfIA2OTIaTB58ru7rWiy5UjgY/edit?usp=sharing"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+              id="heroResumeBtn"
+            >
+              View Resume &nearr;
+            </a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-card">
+              <span class="stat-label">Hometown</span>
+              <strong class="stat-value">Yercaud, TN</strong>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">Core Stack</span>
+              <strong class="stat-value">JS &bull; Python &bull; FastAPI</strong>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">Design &amp; Cloud</span>
+              <strong class="stat-value">Figma &bull; Git &bull;VS code &bull; Github</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-frame">
+            <img
+              src="assets/nirmala-profile.jpg"
+              alt="Portrait of Nirmala Govindhan"
+              class="hero-img"
+            />
+            <div class="floating-badge badge-top">
+              <span class="badge-icon">✨</span>
+              <div>
+                <small>Mindset</small>
+                <strong>Bold &amp; Collaborative</strong>
+              </div>
+            </div>
+            <div class="floating-badge badge-bottom">
+              <span class="badge-icon">⚡</span>
+              <div>
+                <small>Building With</small>
+                <strong>FastAPI &amp; Modern Web</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. MY HOMETOWN: YERCAUD -->
+    <section id="yercaud" class="section hometown-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">02 / My Hometown</span>
+          <h2 class="section-title">Yercaud — Jewel of the South</h2>
+          <p class="section-subtitle">
+            Nestled in the lush Shevaroy Hills of Tamil Nadu, Yercaud is where my journey began.
+          </p>
+        </div>
+
+        <div class="hometown-grid">
+          <div class="hometown-media">
+            <div class="image-card">
+              <img
+                src="assets/yercaud-lake.jpg"
+                alt="Emerald Lake and boat house in Yercaud, Tamil Nadu"
+                class="hometown-img"
+              />
+              <div class="image-caption">
+                <span>📍 Shevaroy Hills, Salem District, Tamil Nadu</span>
+                <span>~1,515 m Elevation</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hometown-story">
+            <h3>Growing Up Amid Misty Hills &amp; Coffee Estates</h3>
+            <p>
+              Known fondly as the <em>“Jewel of the South”</em>, Yercaud is famous for its cool morning mist,
+              winding hairpin bends, fragrant coffee and spice plantations, and the tranquil Emerald Lake.
+            </p>
+            <p>
+              Growing up in a close-knit hill station taught me to observe details closely, stay grounded
+              under pressure, and appreciate harmony—values that directly influence how I design clean
+              interfaces and architect reliable software.
+            </p>
+
+            <div class="yercaud-highlights">
+              <div class="highlight-item">
+                <div class="highlight-icon">☕</div>
+                <div>
+                  <h4>Coffee &amp; Spice Groves</h4>
+                  <p>Surrounded by lush estates that inspire patience and craft.</p>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <div class="highlight-icon">🌊</div>
+                <div>
+                  <h4>Emerald Lake &amp; Mist</h4>
+                  <p>Calm mornings that spark clarity and creative problem-solving.</p>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <div class="highlight-icon">⛰️</div>
+                <div>
+                  <h4>Shevaroy Peaks</h4>
+                  <p>A reminder to aim high while staying rooted in community.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. LIFE SKILLS & PROJECTS + TECH SKILLS -->
+    <section id="skills-projects" class="section skills-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">03 / Growth &amp; Capabilities</span>
+          <h2 class="section-title">Life Skills, Projects &amp; Tech Stack</h2>
+          <p class="section-subtitle">
+            Real-world teamwork, confident stage communication, and the full-stack tools I build with.
+          </p>
+        </div>
+
+        <!-- Life Skills & Projects -->
+        <div class="subsection-block">
+          <h3 class="subsection-title">Life Skills &amp; Projects</h3>
+          <div class="life-projects-grid">
+            <article class="life-card">
+              <div class="life-card-header">
+                <span class="life-icon">🎤</span>
+                <span class="life-tag">Eagle Empire &bull; Communication</span>
+              </div>
+              <h4>Squad Power Presentation — Eagle Empire</h4>
+              <p class="life-quote">
+                “During the Squad Power presentation with my squad <strong>Eagle Empire</strong>, I learnt how to speak boldly and confidently in front of everyone.”
+              </p>
+              <ul class="life-outcomes">
+                <li>Overcame stage hesitation with clear, assertive delivery</li>
+                <li>Presented structured ideas clearly to peers and mentors</li>
+                <li>Strengthened active listening and audience engagement</li>
+              </ul>
+              <figure class="life-media-single">
+                <img
+                  src="assets/squad-eagle-empire.jpg"
+                  alt="Squad Eagle Empire team photo for Squad Power Presentation"
+                />
+                <figcaption>Squad Eagle Empire</figcaption>
+              </figure>
+            </article>
+
+            <article class="life-card">
+              <div class="life-card-header">
+                <span class="life-icon">🛌</span>
+                <span class="life-tag">Teamwork &amp; Product Design</span>
+              </div>
+              <h4>Product Building Challenge — 3-in-1 Eye Mask (iPEACE)</h4>
+              <p class="life-quote">
+                “For the Product Building Challenge, our team designed and built the <strong>iPEACE 3-in-1 Eye Mask</strong> for comfortable, soothing eye care—teaching me the true power of teamwork.”
+              </p>
+              <ul class="life-outcomes">
+                <li>Designed a multi-purpose 3-in-1 eye mask with a removable cooling gel pad and soft comfort layers</li>
+                <li>Collaborated as a team across product ideation, prototyping, branding (iPEACE), and launch poster design</li>
+                <li>Experienced firsthand how shared ownership and teamwork turn an idea into a real product</li>
+              </ul>
+              <div class="life-media-grid">
+                <figure class="life-media-item">
+                  <img
+                    src="assets/eye-mask-product.jpg"
+                    alt="Components of the 3-in-1 Eye Mask built for the Product Building Challenge"
+                  />
+                  <figcaption>3-in-1 Eye Mask Components</figcaption>
+                </figure>
+                <figure class="life-media-item">
+                  <img
+                    src="assets/eye-mask-poster.jpg"
+                    alt="iPEACE 3-in-1 Eye Mask product launch poster"
+                  />
+                  <figcaption>iPEACE Launch Poster</figcaption>
+                </figure>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Tech Skills -->
+        <div class="subsection-block">
+          <div class="skills-header-row">
+            <h3 class="subsection-title">My Tech Skills</h3>
+            <div class="skill-filters">
+              <button class="filter-btn active" data-filter="all" type="button">All</button>
+              <button class="filter-btn" data-filter="frontend" type="button">Frontend &amp; Design</button>
+              <button class="filter-btn" data-filter="backend" type="button">Backend</button>
+              <button class="filter-btn" data-filter="devops" type="button">DevOps &amp; Tools</button>
+            </div>
+          </div>
+
+          <div class="tech-grid">
+            <div class="tech-category-card" data-category="frontend">
+              <div class="tech-cat-head">
+                <span class="tech-cat-icon">🎨</span>
+                <div>
+                  <h4>Frontend &amp; Design</h4>
+                  <p>Responsive layouts, semantic markup &amp; interactive UI</p>
+                </div>
+              </div>
+              <div class="skill-pills">
+                <span class="skill-pill">HTML5</span>
+                <span class="skill-pill">CSS3</span>
+                <span class="skill-pill">JavaScript</span>
+              </div>
+            </div>
+
+            <div class="tech-category-card" data-category="backend">
+              <div class="tech-cat-head">
+                <span class="tech-cat-icon">🗄️</span>
+                <div>
+                  <h4>Backend</h4>
+                  <p>Fast APIs, relational data modeling &amp; server logic</p>
+                </div>
+              </div>
+              <div class="skill-pills">
+                <span class="skill-pill">MySQL</span>
+                <span class="skill-pill">PostgreSQL</span>
+                <span class="skill-pill">Python</span>
+                <!-- <span class="skill-pill">FastAPI</span> -->
+              </div>
+            </div>
+
+            <div class="tech-category-card" data-category="devops">
+              <div class="tech-cat-head">
+                <span class="tech-cat-icon">🚀</span>
+                <div>
+                  <h4>DevOps &amp; Tools</h4>
+                  <p>Version control, cloud deployment, BaaS &amp; visual prototyping</p>
+                </div>
+              </div>
+              <div class="skill-pills">
+                <span class="skill-pill">GitHub</span>
+                <span class="skill-pill">VS code</span>
+                <!-- <span class="skill-pill">Supabase</span> -->
+                <span class="skill-pill">Figma</span>
+                <span class="skill-pill">Canva</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. MY BOOKING.COM WEBSITE -->
+    <section id="booking-project" class="section booking-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">04 / Featured Web Project</span>
+          <h2 class="section-title">My Booking.com Website</h2>
+          <p class="section-subtitle">
+            A travel &amp; accommodation booking web experience crafted for seamless search, stay discovery, and clean responsive design.
+          </p>
+        </div>
+
+        <div class="booking-showcase">
+          <div class="booking-preview">
+            <img
+              src="assets/resort-booking.jpg"
+              alt="VS Code code preview of stay.html and stay.css for Nirmala's Resort Booking website"
+              class="booking-img"
+            />
+          </div>
+
+          <div class="booking-details">
+            <span class="project-badge">Featured Web Application</span>
+            <h3>Resort &amp; Stay Booking Website</h3>
+            <p>
+              Designed and developed a responsive resort &amp; hotel booking website inspired by Booking.com—showcasing
+              resort stays, room galleries, relaxing views, and curated hotel amenities across clean, multi-page HTML &amp; CSS layouts.
+            </p>
+
+            <div class="feature-list">
+              <div class="feature-item">
+                <span class="check-icon">✓</span>
+                <span>Full gallery layouts showcasing resort rooms, pool &amp; scenic views</span>
+              </div>
+              <div class="feature-item">
+                <span class="check-icon">✓</span>
+                <span>Hotel amenities grid (Wi-Fi, Swimming Pool, Spa Wellness &amp; more)</span>
+              </div>
+              <div class="feature-item">
+                <span class="check-icon">✓</span>
+                <span>Responsive multi-page layout built with HTML5 &amp; CSS3</span>
+              </div>
+            </div>
+
+            <div class="booking-stack">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>GitHub Pages</span>
+              <span>Responsive Design</span>
+            </div>
+
+            <div class="booking-actions">
+              <a
+                href="https://nirmalagovindhan.github.io/HOTEL_STATIC/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+                id="bookingLiveBtn"
+              >
+                View Live Website &nearr;
+              </a>
+              <a
+                href="https://github.com/nirmalagovindhan/HOTEL_STATIC"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+                id="bookingRepoBtn"
+              >
+                GitHub Repository
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. HOBBIES & ACTIVITIES -->
+    <section id="hobbies" class="section hobbies-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">05 / Beyond Code</span>
+          <h2 class="section-title">Hobbies &amp; Activities</h2>
+          <p class="section-subtitle">
+            Things that keep me energized, grounded, and creative outside of software development.
+          </p>
+        </div>
+
+        <div class="hobbies-grid">
+          <article class="hobby-card">
+            <span class="hobby-icon">🎤</span>
+            <h3>Singing</h3>
+            <p>Expressing creativity, rhythm, and calm focus through music and melody.</p>
+          </article>
+
+          <article class="hobby-card">
+            <span class="hobby-icon">📚</span>
+            <h3>Book Reading</h3>
+            <p>Discovering fresh perspectives, ideas, and continuous self-growth through books.</p>
+          </article>
+
+          <article class="hobby-card">
+            <span class="hobby-icon">🥋</span>
+            <h3>Karate</h3>
+            <p>Practicing martial arts discipline, inner balance, confidence, and physical strength.</p>
+          </article>
+
+          <article class="hobby-card">
+            <span class="hobby-icon">🤝</span>
+            <h3>Volunteer Activities</h3>
+            <p>Contributing to community outreach programs and creating joyful moments with children.</p>
+          </article>
+
+          <article class="hobby-card">
+            <span class="hobby-icon">✈️</span>
+            <h3>Traveling</h3>
+            <p>Exploring scenic hills, waterfalls, lakes, and peaceful cultural landmarks.</p>
+          </article>
+        </div>
+
+        <div class="hobby-gallery-block">
+          <h3 class="subsection-title">Moments &amp; Memories</h3>
+          <div class="hobby-gallery">
+            <figure class="gallery-card">
+              <img
+                src="assets/hobby-karate.jpg"
+                alt="Nirmala Govindhan in Karate uniform with black belt"
+                class="gallery-img"
+              />
+              <figcaption>
+                <span class="gallery-tag">Karate</span>
+                <strong>Discipline &amp; Martial Arts</strong>
+              </figcaption>
+            </figure>
+
+            <figure class="gallery-card">
+              <img
+                src="assets/hobby-volunteer.jpg"
+                alt="Volunteer team outreach and community screening activity"
+                class="gallery-img gallery-img-center"
+              />
+              <figcaption>
+                <span class="gallery-tag">Volunteering</span>
+                <strong>Community Outreach &amp; Screening</strong>
+              </figcaption>
+            </figure>
+
+            <figure class="gallery-card">
+              <img
+                src="assets/hobby-travel-adiyogi.jpg"
+                alt="Traveling at Adiyogi Shiva statue"
+                class="gallery-img"
+              />
+              <figcaption>
+                <span class="gallery-tag">Traveling</span>
+                <strong>Adiyogi, Coimbatore</strong>
+              </figcaption>
+            </figure>
+
+            <figure class="gallery-card">
+              <img
+                src="assets/hobby-travel-falls.jpg"
+                alt="Traveling at a scenic waterfall"
+                class="gallery-img"
+              />
+              <figcaption>
+                <span class="gallery-tag">Traveling</span>
+                <strong>Waterfall Exploration</strong>
+              </figcaption>
+            </figure>
+
+            <figure class="gallery-card">
+              <img
+                src="assets/hobby-travel-park.jpg"
+                alt="Traveling at a scenic park with elephant sculpture"
+                class="gallery-img"
+              />
+              <figcaption>
+                <span class="gallery-tag">Traveling</span>
+                <strong>Scenic Park Visit</strong>
+              </figcaption>
+            </figure>
+
+            <figure class="gallery-card">
+              <img
+                src="assets/hobby-travel-lake.jpg"
+                alt="Traveling by a calm mountain lake"
+                class="gallery-img"
+              />
+              <figcaption>
+                <span class="gallery-tag">Traveling</span>
+                <strong>Lakeside Retreat</strong>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CONTACT & MAIL ID -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">06 / Let’s Connect</span>
+          <h2 class="section-title">Contact &amp; Mail ID</h2>
+          <p class="section-subtitle">
+            Open to internships, entry-level developer opportunities, collaborations, and exciting web projects.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info-card">
+            <h3>Direct Contact</h3>
+            <p class="contact-intro">
+              Feel free to reach out directly via email or connect through GitHub and LinkedIn.
+            </p>
+
+            <div class="contact-methods">
+              <div class="contact-item">
+                <div class="contact-icon">✉️</div>
+                <div class="contact-meta">
+                  <span class="contact-label">Mail ID</span>
+                  <a href="mailto:nirmalagovinthan367@gmail.com" id="emailLink" class="contact-value">
+                    nirmalagovinthan367@gmail.com
+                  </a>
+                </div>
+                <button type="button" class="copy-btn" id="copyEmailBtn">
+                  Copy
+                </button>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">📞</div>
+                <div class="contact-meta">
+                  <span class="contact-label">Phone</span>
+                  <a href="tel:9363372360" id="phoneLink" class="contact-value">
+                    9363372360
+                  </a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">📍</div>
+                <div class="contact-meta">
+                  <span class="contact-label">Location</span>
+                  <span class="contact-value">Yercaud, Tamil Nadu, India</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-row">
+              <a
+                href="https://docs.google.com/document/d/1hfiKY-p93LYmDGLzL8mfIA2OTIaTB58ru7rWiy5UjgY/edit?usp=sharing"
+                id="contactResumeLink"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-chip"
+              >
+                Resume
+              </a>
+              <a href="https://github.com/nirmalagovindhan" id="githubLink" target="_blank" rel="noopener noreferrer" class="social-chip">
+                GitHub
+              </a>
+              <a href="https://www.linkedin.com/" id="linkedinLink" target="_blank" rel="noopener noreferrer" class="social-chip">
+                LinkedIn
+              </a>
+              <!-- <a href="https://vercel.com/" id="vercelLink" target="_blank" rel="noopener noreferrer" class="social-chip">
+                Vercel
+              </a> -->
+            </div>
+          </div>
+
+          <form class="contact-form-card" id="contactForm" novalidate>
+            <h3>Send a Message</h3>
+            <div class="form-group">
+              <label for="senderName">Your Name</label>
+              <input type="text" id="senderName" name="name" placeholder="Enter your name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="senderEmail">Your Email</label>
+              <input type="email" id="senderEmail" name="email" placeholder="you@example.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="messageSubject">Subject</label>
+              <input type="text" id="messageSubject" name="subject" placeholder="Project inquiry / Opportunity" required />
+            </div>
+
+            <div class="form-group">
+              <label for="messageBody">Message</label>
+              <textarea id="messageBody" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Send Message
+            </button>
+            <p class="form-feedback" id="formFeedback"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="currentYear"></span> Nirmala Govindhan. Crafted from Yercaud with HTML5, CSS3 &amp; JavaScript.</p>
+      <a href="#top" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
